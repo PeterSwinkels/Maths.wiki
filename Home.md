@@ -1,0 +1,1 @@
+An attempt at writing a serious math teaching program. It should work properly, but there are better programs out there. Not meant for serious use.
